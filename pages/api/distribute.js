@@ -1,5 +1,5 @@
 const crypto = require("node:crypto");
-const StellarSdk = require("@stellar/stellar-sdk");
+const StellarSdk = require("stellar-sdk");
 
 const {
   DistributionError,
